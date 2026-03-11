@@ -1,0 +1,22 @@
+# مجلد الأصول المحمّلة (كبير الحجم)
+Tawasol_Offline_Assets_Full/
+Tawasol_Offline_Assets/
+
+# بايثون
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.eggs/
+*.egg-info/
+*.egg
+venv/
+.venv/
+
+# IDE و نظام التشغيل
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+*.local
